@@ -12,3 +12,20 @@ Must be one of the following:
 - chore: Changes to the build process or auxiliary tools and libraries such as documentation generation
 
 Referenced: https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#type
+
+# Branches
+
+## master
+|features  |tests  |
+|---|---|
+|complete  |complete  |
+
+## testing
+|features  |tests  |
+|---|---|
+|complete  |incomplete  |
+
+## working-*
+|features  |tests  |
+|---|---|
+|incomplete  |incomplete  |
