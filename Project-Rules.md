@@ -16,16 +16,16 @@ Referenced: https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#type
 # Branches
 
 ## master
-|features  |tests  |
-|---|---|
-|complete  |complete  |
+|features  |tests  |docs|
+|---|---|---|
+|complete  |complete  |complete|
 
 ## testing
-|features  |tests  |
-|---|---|
-|complete  |incomplete  |
+|features  |tests  |docs|
+|---|---|---|
+|complete  |incomplete  |incomplete|
 
 ## working-*
-|features  |tests  |
-|---|---|
-|incomplete  |incomplete  |
+|features  |tests  |docs|
+|---|---|---|
+|incomplete  |incomplete  |incomplete|
